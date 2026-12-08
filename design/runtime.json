@@ -1,0 +1,23 @@
+{
+  "title": "distillery \u2014 runtime architecture",
+  "canvas": [
+    1200,
+    700
+  ],
+  "zones": [],
+  "nodes": [
+    {
+      "id": "core",
+      "package": "distillery",
+      "x": 80,
+      "y": 80,
+      "w": 220,
+      "h": 80,
+      "label": "core",
+      "sub": "initial module boundary",
+      "note": null,
+      "tone": "core"
+    }
+  ],
+  "edges": []
+}

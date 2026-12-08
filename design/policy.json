@@ -1,0 +1,11 @@
+{
+  "title": "distillery",
+  "root": "src",
+  "prefix": "",
+  "order": [],
+  "levels": [],
+  "foreign": [],
+  "edge_kinds": {},
+  "omit": [],
+  "proposals": []
+}
